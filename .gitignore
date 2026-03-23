@@ -1,0 +1,17 @@
+.lake/
+lake-packages/
+build/
+*.olean
+*.ilean
+*.trace
+*.hash
+*.ir
+paper.tex
+refs.bib
+*.pdf
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.synctex.gz
